@@ -1,5 +1,3 @@
-# API
-
 - [cn2an.cn2an](#cn2ancn2an)
 - [cn2an.cn2an](#cn2anan2cn)
 
