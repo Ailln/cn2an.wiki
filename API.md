@@ -34,8 +34,8 @@ print(output)
 # 123
 
 # 在 normal 模式下，还可以将 一二三 进行转化
-output = cn2an.cn2an("一二三")
-# or output = cn2an.cn2an("一二三", "normal")
+output = cn2an.cn2an("一二三", "normal")
+# or output = cn2an.cn2an("一二三")
 print(output)
 # 123
 
@@ -74,26 +74,23 @@ cn2an.an2cn(inputs=None, mode="low")
 import cn2an
 
 # 在 low 模式下，数字转化为小写的中文数字
-output = cn2an.an2cn("123")
-# or output = cn2an.an2cn("123", "low")
+output = cn2an.an2cn("123", "low")
+# or output = cn2an.an2cn("123")
 print(output)
 # 一百二十三
 
 # 在 up 模式下，数字转化为大写的中文数字
-output = cn2an.an2cn("123")
-# or output = cn2an.an2cn("123", "up")
+output = cn2an.an2cn("123", "up")
 print(output)
 # 壹佰贰拾叁
 
 # 在 rmb 模式下，数字转化为人民币专用的描述
-output = cn2an.an2cn("123")
-# or output = cn2an.an2cn("123", "rmb")
+output = cn2an.an2cn("123", "rmb")
 print(output)
 # 壹佰贰拾叁元整
 
 # 在 smart 模式下，可以将混合描述数字转化为小写的中文数字
-output = cn2an.an2cn("123")
-# or output = cn2an.an2cn("1百23", "smart")
+utput = cn2an.an2cn("1百23", "smart")
 print(output)
 # 一百二十三
 ```
