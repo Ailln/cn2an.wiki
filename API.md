@@ -4,15 +4,15 @@
 ## cn2an.cn2an
 
 ```python
-cn2an.cn2an(inputs=None, mode="normal")
+cn2an.cn2an(inputs=None, mode="strict")
 ```
 
 ### Args:
 
 - **inputs** _`str`_: 待转化输入数据。
 - **mode** _`enum:str`_: 数据转化的模式。
-  1. normal: 正常模式；
-  2. strict: 严格模式；
+  1. strict: 严格模式；
+  2. normal: 正常模式；
   3. smart: 智能模式。
 
 ### Returns:
@@ -30,12 +30,12 @@ import cn2an
 
 # 在 strict 模式下，只有严格符合的才可以进行转化
 output = cn2an.cn2an("一百二十三", "strict")
+# or output = cn2an.cn2an("一二三")
 print(output)
 # 123
 
 # 在 normal 模式下，还可以将 一二三 进行转化
 output = cn2an.cn2an("一二三", "normal")
-# or output = cn2an.cn2an("一二三")
 print(output)
 # 123
 
