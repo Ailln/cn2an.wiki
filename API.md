@@ -13,7 +13,7 @@ cn2an.cn2an(inputs=None, mode="strict")
 - **mode** _`enum:str`_: 数据转化的模式。
   1. strict: 严格模式；
   2. normal: 正常模式；
-  3. smart: 智能模式。
+  3. smart: 智能模式（开发中，暂不能使用）。
 
 ### Returns:
 
@@ -39,7 +39,7 @@ output = cn2an.cn2an("一二三", "normal")
 print(output)
 # 123
 
-# 在 smart 模式下，还可以将混合描述的 1百23 进行转化
+# 在 smart 模式下，还可以将混合描述的 1百23 进行转化（开发中，暂不能使用）
 output = cn2an.cn2an("1百23", "smart")
 print(output)
 # 123
@@ -58,7 +58,7 @@ cn2an.an2cn(inputs=None, mode="low")
   1. low: 小写模式；
   2. up: 大写模式；
   3. rmb: 人民币模式；
-  4. smart: 智能模式。
+  4. smart: 智能模式（开发中，暂不能使用）。
 
 ### Returns:
 
@@ -89,7 +89,7 @@ output = cn2an.an2cn("123", "rmb")
 print(output)
 # 壹佰贰拾叁元整
 
-# 在 smart 模式下，可以将混合描述数字转化为小写的中文数字
+# 在 smart 模式下，可以将混合描述数字转化为小写的中文数字（开发中，暂不能使用）
 utput = cn2an.an2cn("1百23", "smart")
 print(output)
 # 一百二十三
