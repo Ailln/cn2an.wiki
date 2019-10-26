@@ -43,6 +43,11 @@ print(output)
 output = cn2an.cn2an("1百23", "smart")
 print(output)
 # 123
+
+# 全模式支持负数
+output = cn2an.cn2an("负一百二十三")
+print(output)
+# -123
 ```
 
 ## cn2an.an2cn
@@ -90,7 +95,12 @@ print(output)
 # 壹佰贰拾叁元整
 
 # 在 smart 模式下，可以将混合描述数字转化为小写的中文数字（开发中，暂不能使用）
-utput = cn2an.an2cn("1百23", "smart")
+output = cn2an.an2cn("1百23", "smart")
 print(output)
 # 一百二十三
+
+# 全模式支持负数
+output = cn2an.cn2an("-123")
+print(output)
+# 负一百二十三
 ```
