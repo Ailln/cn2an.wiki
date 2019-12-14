@@ -58,7 +58,7 @@ cn2an.an2cn(inputs=None, mode="low")
 
 ### Args:
 
-- **inputs** _`int|float|str`_: 待转化输入数据，最大支持`10*32`。。
+- **inputs** _`int|float|str`_: 待转化输入数据，最大支持`10*32`。
 - **mode** _`enum:str`_: 数据转化的模式。
   1. low: 小写模式；
   2. up: 大写模式；
