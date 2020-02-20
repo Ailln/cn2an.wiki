@@ -110,8 +110,8 @@ cn2an.transform(sentence=None, method="cn2an")
 
 ### Args:
 
-- **sentence** _`str`_: 待转化句子。
-- **method** _`enum:str`_: 数据转化的模式。
+- **inputs** _`str`_: 待转化句子。
+- **mode** _`enum:str`_: 数据转化的模式。
   1. cn2an: `中文数字`转`阿拉伯数字`；
   2. an2cn: `阿拉伯数字`转`中文数字`。
 
@@ -128,11 +128,13 @@ cn2an.transform(sentence=None, method="cn2an")
 ```python
 import cn2an
 
+# 在 cn2an 模式下，句子中的中文数字转化为阿拉伯数字
 output = cn2an.transform("我捡了一百块钱", "cn2an")
 # or output = cn2an.transform("我捡了一百块钱")
 print(output)
 # 我捡了100块钱
 
+# 在 an2cn 模式下，句子中的阿拉伯数字转化为中文数字
 output = cn2an.transform("我捡了100块钱", "an2cn")
 print(output)
 # 我捡了一百块钱
