@@ -267,6 +267,19 @@ func main(){
 }
 // { output: "一百二十三", msg: "转化成功" }
 ```
+### Julia
+
+```julia
+using Pkg
+Pkg.add("HTTP")
+
+url = "https://api.dovolopor.com/v1/cn2an"
+params = HTTP.URIs.escapeuri(["text"=>"123","function"=>"an2cn","method"=>"low"])
+
+r = HTTP.get(url * "?" * params, ["Content-Type"=>"application/json"])
+print(String(r.body))
+# { output: "一百二十三", msg: "转化成功" }
+```
 
 ### Python
 
